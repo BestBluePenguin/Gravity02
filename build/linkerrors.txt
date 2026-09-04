@@ -1,0 +1,20 @@
+================================================================================
+Linker Errors
+Generated: 2026-09-02T19:59:53.001Z
+Total Errors: 5
+================================================================================
+
+[LNK2019] (MSVC)
+unresolved external symbol "public: __cdecl Application::Application(void)" (??0Application@@QEAA@XZ) referenced in function main [C:\Users\georg\Documents\GitHub\Gravity02\build\Gravity02.vcxproj]
+
+[LNK2019] (MSVC)
+unresolved external symbol "public: __cdecl Application::~Application(void)" (??1Application@@QEAA@XZ) referenced in function main [C:\Users\georg\Documents\GitHub\Gravity02\build\Gravity02.vcxproj]
+
+[LNK2019] (MSVC)
+unresolved external symbol "public: int __cdecl Application::Initalize(void)" (?Initalize@Application@@QEAAHXZ) referenced in function main [C:\Users\georg\Documents\GitHub\Gravity02\build\Gravity02.vcxproj]
+
+[LNK2019] (MSVC)
+unresolved external symbol "public: int __cdecl Application::Run(void)" (?Run@Application@@QEAAHXZ) referenced in function main [C:\Users\georg\Documents\GitHub\Gravity02\build\Gravity02.vcxproj]
+
+[LNK1120] (MSVC)
+4 unresolved externals [C:\Users\georg\Documents\GitHub\Gravity02\build\Gravity02.vcxproj]
