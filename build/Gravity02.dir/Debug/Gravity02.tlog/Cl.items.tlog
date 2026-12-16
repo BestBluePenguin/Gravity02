@@ -1,6 +1,9 @@
-C:\Users\georg\Documents\GitHub\Gravity02\main.cpp;C:\Users\georg\Documents\GitHub\Gravity02\build\Gravity02.dir\Debug\main.obj
-C:\Users\georg\Documents\GitHub\Gravity02\Application.cpp;C:\Users\georg\Documents\GitHub\Gravity02\build\Gravity02.dir\Debug\Application.obj
-C:\Users\georg\Documents\GitHub\Gravity02\window.cpp;C:\Users\georg\Documents\GitHub\Gravity02\build\Gravity02.dir\Debug\window.obj
-C:\Users\georg\Documents\GitHub\Gravity02\scene.cpp;C:\Users\georg\Documents\GitHub\Gravity02\build\Gravity02.dir\Debug\scene.obj
-C:\Users\georg\Documents\GitHub\Gravity02\primitive_type.cpp;C:\Users\georg\Documents\GitHub\Gravity02\build\Gravity02.dir\Debug\primitive_type.obj
-C:\Users\georg\Documents\GitHub\Gravity02\rasterization.cpp;C:\Users\georg\Documents\GitHub\Gravity02\build\Gravity02.dir\Debug\rasterization.obj
+C:\Users\georg\Documents\GitHub\Gravity02\src\main.cpp;C:\Users\georg\Documents\GitHub\Gravity02\build\Gravity02.dir\Debug\main.obj
+C:\Users\georg\Documents\GitHub\Gravity02\src\core\application.cpp;C:\Users\georg\Documents\GitHub\Gravity02\build\Gravity02.dir\Debug\application.obj
+C:\Users\georg\Documents\GitHub\Gravity02\src\core\window.cpp;C:\Users\georg\Documents\GitHub\Gravity02\build\Gravity02.dir\Debug\window.obj
+C:\Users\georg\Documents\GitHub\Gravity02\src\camera\camera.cpp;C:\Users\georg\Documents\GitHub\Gravity02\build\Gravity02.dir\Debug\camera.obj
+C:\Users\georg\Documents\GitHub\Gravity02\src\physics\physics.cpp;C:\Users\georg\Documents\GitHub\Gravity02\build\Gravity02.dir\Debug\physics.obj
+C:\Users\georg\Documents\GitHub\Gravity02\src\rendering\rasterization.cpp;C:\Users\georg\Documents\GitHub\Gravity02\build\Gravity02.dir\Debug\rasterization.obj
+C:\Users\georg\Documents\GitHub\Gravity02\src\rendering\shapes.cpp;C:\Users\georg\Documents\GitHub\Gravity02\build\Gravity02.dir\Debug\shapes.obj
+C:\Users\georg\Documents\GitHub\Gravity02\src\scene\primitive_type.cpp;C:\Users\georg\Documents\GitHub\Gravity02\build\Gravity02.dir\Debug\primitive_type.obj
+C:\Users\georg\Documents\GitHub\Gravity02\src\scene\scene.cpp;C:\Users\georg\Documents\GitHub\Gravity02\build\Gravity02.dir\Debug\scene.obj

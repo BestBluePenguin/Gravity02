@@ -1,8 +1,8 @@
 cmake_minimum_required(VERSION 3.20.0)
 project(Gravity02 VERSION 0.0.5 LANGUAGES C CXX)
 
-add_library(glad STATIC "${CMAKE_CURRENT_SOURCE_DIR}/glad.c")
-target_include_directories(glad PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/include")
+add_library(glad STATIC third_party/glad/glad.c)
+target_include_directories(glad PUBLIC third_party/glad/include)
 
 include(FetchContent)
 
@@ -53,14 +53,18 @@ find_package(OpenGL REQUIRED)
 
 
 
-add_executable(Gravity02 
-    main.cpp 
-    Application.hpp Application.cpp
-    window.hpp window.cpp
-    scene.hpp scene.cpp
-    primitive_type.hpp primitive_type.cpp
-    renderer.hpp 
-    rasterization.hpp rasterization.cpp)
+add_executable(Gravity02
+    src/main.cpp
+    src/core/application.cpp
+    src/core/window.cpp
+    src/camera/camera.cpp
+    src/physics/physics.cpp
+    src/rendering/rasterization.cpp
+    src/rendering/shapes.cpp
+    src/scene/primitive_type.cpp
+    src/scene/scene.cpp
+)
+target_include_directories(Gravity02 PRIVATE src)
 
 target_link_libraries(Gravity02 PRIVATE imgui glad SDL3::SDL3 OpenGL::GL glm::glm)
 
