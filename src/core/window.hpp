@@ -39,10 +39,10 @@ class Window
     SDL_WindowID GetID() const;
     
     /// @brief Make window OpenGL context current
-    void Window::MakeCurrent();
+    void MakeCurrent();
 
     /// @brief Swaps buffers
-    void Window::SwapBuffers();
+    void SwapBuffers();
     
     /// @brief Gets the size of the window
     /// @param width reference to width

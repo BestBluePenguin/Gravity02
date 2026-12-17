@@ -25,3 +25,19 @@ CMakeUserPresets.json
 /.ninja_log
 /build.ninja
 /.vs/
+
+# Visual Studio generated files
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.suo
+
+# Additional build artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
