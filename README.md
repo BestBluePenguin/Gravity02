@@ -13,6 +13,19 @@ Ray tracing Einsteinian physics around high mass objects
 | `src/physics/` | Reserved for geodesic calculations |
 | `third_party/glad/` | Bundled OpenGL loader and headers |
 
-Keep each implementation beside its header. Include project headers relative to
-`src/`, as in `#include "camera/camera.hpp"`. Register new implementation files
-in the `Gravity02` target in `CMakeLists.txt`.
+
+## Road Map
+
+### In progress:
+- [ ] Implement raster rendering
+- [ ] Implement simple point lights
+- [ ] Implement simple reflection
+- [ ] Implement sky box
+### Next:
+- [ ] Implement simple ray tracing
+- [ ] Implement sky box 
+- [ ] Implement point lights
+- [ ] Implement reflections
+### Future Features:
+- [ ] Implement Geodesic calculating
+- [ ] Relativistic ray tracing
